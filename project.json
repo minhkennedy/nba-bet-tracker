@@ -1,0 +1,21 @@
+{
+  "overview": "An NBA bet tracker that lets you paste raw bet text and instantly parse it into structured entries. Track wins, losses, and pending bets with a stats dashboard showing P&L and win rate — all stored locally in your browser.",
+  "features": [
+    "Paste raw bet text and auto-parse into structured entries",
+    "Filter tabs: All / Pending / Wins / Losses",
+    "Click any bet to mark it win, loss, or push",
+    "Stats dashboard: total bets, win rate, P&L, pending count",
+    "localStorage persistence across sessions",
+    "Clean minimal dark UI"
+  ],
+  "category": "productivity",
+  "tags": [
+    "nba",
+    "betting",
+    "tracker",
+    "sports",
+    "stats",
+    "dark-ui"
+  ],
+  "last_updated": "2026-04-20T02:44:30.981Z"
+}
